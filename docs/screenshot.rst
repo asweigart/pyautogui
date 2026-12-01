@@ -69,6 +69,8 @@ The optional `confidence` keyword argument specifies the accuracy with which the
 
 **Note**: You need to have `OpenCV <https://pypi.org/project/opencv-python/>`_ installed for the `confidence` keyword to work.
 
+**Note**: The locate functions do not match images across different scales. The template image must have the exact same pixel dimensions and scale as the target on screen. Resized template images or targets affected by browser zoom or display DPI scaling will not match, even when `confidence` is set below `1.0`.
+
 The `locateCenterOnScreen()` function combines `locateOnScreen()` and `center()`:
 
     >>> import pyautogui
